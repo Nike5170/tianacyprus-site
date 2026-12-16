@@ -11,6 +11,7 @@
 <meta property="og:title" content="TIANA CYPRUS — Недвижимость на Северном Кипре">
 <meta property="og:description" content="Подбор недвижимости на Северном Кипре: квартиры, виллы и проекты у моря. Индивидуальный подход, сравнение вариантов и сопровождение покупки.">
 <meta property="og:url" content="https://tianacyprus.com/">
+<meta property="og:locale" content="ru_RU">
 <meta name="theme-color" content="#555B5C">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261101-icons-final2">
 <link rel="icon" href="/favicon.ico?v=20261101-icons-final2" sizes="any">
@@ -1055,7 +1056,7 @@ footer#contact .footer-bottom {
     <a href="#cooperation" data-i18n="cooperationNav">Сотрудничество</a>
   </nav>
   <div class="lang" aria-label="Язык">
-    <button type="button" data-language="ru" aria-pressed="true">RU</button><span aria-hidden="true"> / </span><button type="button" data-language="en" aria-pressed="false" disabled aria-disabled="true" title="Английская версия в подготовке">EN</button>
+    <button type="button" data-language="ru" aria-pressed="true">RU</button><span aria-hidden="true"> / </span><button type="button" data-language="en" aria-pressed="false">EN</button>
   </div>
   <button type="button" class="menu-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
     <span></span><span></span><span></span>
@@ -1099,7 +1100,7 @@ footer#contact .footer-bottom {
   </div>
 </section>
 <section class="cooperation wrap" id="cooperation" aria-labelledby="cooperation-title">
-  <h2 id="cooperation-title">Сотрудничество</h2>
+  <h2 id="cooperation-title" data-lang-key="cooperationTitle">Сотрудничество</h2>
   <div class="cooperation-copy">
     <p data-i18n="cooperation1">Открыта к сотрудничеству с агентствами недвижимости, брокерами и другими профессиональными участниками рынка.</p>
     <p data-i18n="cooperation2">Предоставляю информацию о проектах Северного Кипра, организую презентации и просмотры, сопровождаю клиентов партнёров.</p>
@@ -1158,14 +1159,14 @@ footer#contact .footer-bottom {
   portrait.setAttribute("role", "button");
   portrait.setAttribute("tabindex", "0");
   portrait.setAttribute("aria-pressed", "false");
-  portrait.setAttribute("aria-label", "Показать фотографию в приглушённом цвете");
+  portrait.setAttribute("aria-label", (document.documentElement.lang === "en" ? "Show the portrait in muted colour" : "Показать фотографию в приглушённом цвете"));
 
   const toggleColor = () => {
     const active = portrait.classList.toggle("is-color");
     portrait.setAttribute("aria-pressed", String(active));
     portrait.setAttribute(
       "aria-label",
-      active ? "Вернуть чёрно-белую фотографию" : "Показать фотографию в приглушённом цвете"
+      active ? (document.documentElement.lang === "en" ? "Return to the monochrome portrait" : "Вернуть чёрно-белую фотографию") : (document.documentElement.lang === "en" ? "Show the portrait in muted colour" : "Показать фотографию в приглушённом цвете")
     );
   };
 
@@ -1190,4 +1191,51 @@ footer#contact .footer-bottom {
 })();
 </script>
 
+<script>
+(() => {
+ const translations = {"ru":{"projects":"Проекты","buyers":"Покупателям","cooperationNav":"Сотрудничество","heroTitle":"Недвижимость<br>на Северном Кипре","heroSubtitle":"Индивидуальный подбор и продажа.<br>Сопровождение покупки.<br>Профессиональное сотрудничество.","heroLink":"Смотреть проекты →","aboutLabel":"ТИАНА","about1":"Я работаю с жилой и курортной недвижимостью на Северном Кипре.","about2":"В зависимости от ваших целей подбираю проекты, знакомлю с предложениями застройщиков и условиями покупки.","about3":"Организую ознакомительные поездки и просмотры недвижимости, сопровождаю клиентов в процессе покупки и остаюсь на связи после сделки.","allProjects":"Смотреть все","cooperation1":"Открыта к сотрудничеству с агентствами недвижимости, брокерами и другими профессиональными участниками рынка.","cooperation2":"Предоставляю информацию о проектах Северного Кипра, организую презентации и просмотры, сопровождаю клиентов партнёров.","cooperationLink":"Обсудить сотрудничество →","cooperationTitle":"Сотрудничество"},"en":{"projects":"Projects","buyers":"For Buyers","cooperationNav":"Partnerships","heroTitle":"Real Estate<br>in Northern Cyprus","heroSubtitle":"Property selection and sales.<br>Purchase assistance.<br>Professional partnerships.","heroLink":"Explore projects →","aboutLabel":"TIANA","about1":"I work with residential and resort properties in Northern Cyprus.","about2":"Based on your goals, I select suitable developments and introduce you to developers’ offers and purchase terms.","about3":"I arrange property viewing trips, guide clients through the buying process and stay in touch after the purchase.","allProjects":"View all","cooperation1":"I welcome collaboration with real estate agencies, brokers and other industry professionals.","cooperation2":"I provide information on developments in Northern Cyprus, arrange presentations and property viewings, and assist partners’ clients throughout the buying process.","cooperationLink":"Get in touch →","cooperationTitle":"Partnerships"}};
+ const metadata = {"ru":{"title":"TIANA CYPRUS — Недвижимость на Северном Кипре","description":"Подбор недвижимости на Северном Кипре: квартиры, виллы и проекты у моря. Индивидуальный подход, сравнение вариантов и сопровождение покупки."},"en":{"title":"TIANA CYPRUS — Real Estate in Northern Cyprus","description":"Property selection and sales in Northern Cyprus, with support throughout the buying process and professional partnerships."}};
+ const attributes = [["#main-navigation","aria-label","Основная навигация","Main navigation"],[".lang","aria-label","Язык","Language"],[".projects-carousel","aria-label","Проекты","Projects"],[".footer-social","aria-label","Социальные сети","Social networks"],[".hero-illustration img","alt","Художественная иллюстрация современной приморской архитектуры с деревом и видом на море","Architectural illustration of a modern seaside residence with a tree and sea views"],[".about-image img","alt","Тиана","Tiana"]];
+ let current = 'ru';
+ const nodes = [...document.querySelectorAll('[data-i18n], [data-lang-key]')];
+ function applyLanguage(lang) {
+  if (lang !== 'ru' && lang !== 'en') lang = 'en';
+  current = lang;
+  document.documentElement.lang = lang;
+  for (const node of nodes) {
+   const key = node.dataset.langKey || node.dataset.i18n;
+   if (key in translations[lang]) node.innerHTML = translations[lang][key];
+  }
+  for (const [selector, attr, ruValue, enValue] of attributes) {
+   document.querySelector(selector)?.setAttribute(attr, lang === 'ru' ? ruValue : enValue);
+  }
+  document.querySelectorAll('[data-language]').forEach(button =>
+   button.setAttribute('aria-pressed', String(button.dataset.language === lang)));
+  document.title = metadata[lang].title;
+  document.querySelector('meta[name="description"]').content = metadata[lang].description;
+  document.querySelector('meta[property="og:title"]').content = metadata[lang].title;
+  document.querySelector('meta[property="og:description"]').content = metadata[lang].description;
+  document.querySelector('meta[property="og:locale"]').content = lang === 'ru' ? 'ru_RU' : 'en_GB';
+  const url = 'https://tianacyprus.com/' + (lang === 'en' ? '?lang=en' : '');
+  document.querySelector('link[rel="canonical"]').href = url;
+  document.querySelector('meta[property="og:url"]').content = url;
+  const portrait = document.querySelector('.about-image[role="button"]');
+  if (portrait) portrait.setAttribute('aria-label', lang === 'en'
+   ? (portrait.classList.contains('is-color') ? 'Return to the monochrome portrait' : 'Show the portrait in muted colour')
+   : (portrait.classList.contains('is-color') ? 'Вернуть чёрно-белую фотографию' : 'Показать фотографию в приглушённом цвете'));
+ }
+ const fromUrl = () => new URL(location.href).searchParams.get('lang') === 'en' ? 'en' : 'ru';
+ document.querySelectorAll('[data-language]').forEach(button => button.addEventListener('click', () => {
+  const lang = button.dataset.language;
+  if (lang === current) return;
+  applyLanguage(lang);
+  const url = new URL(location.href);
+  url.searchParams.set('lang', lang);
+  try { history.pushState({lang}, '', url.href); } catch (_) {}
+ }));
+ window.addEventListener('popstate', () => applyLanguage(fromUrl()));
+ applyLanguage(fromUrl());
+})();
+</script>
 </body></html>
+
