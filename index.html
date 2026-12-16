@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" id="top">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TIANA CYPRUS — Недвижимость на Северном Кипре</title>
@@ -24,7 +24,6 @@
 :root{--paper:#FAFAFA;--paper2:#FAFAFA;--ink:#282b2d;--soft:#666b6a;--line:#e0e3e1;--olive:#7d8678;--gutter:clamp(22px,5.2vw,84px);--serif:"Inter",Arial,sans-serif;--sans:"Inter",Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}.wrap{max-width:1600px;margin:auto;padding-inline:var(--gutter)}
 header{position:absolute;top:0;left:0;width:100%;z-index:10;display:flex;align-items:center;gap:34px;padding:22px var(--gutter);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.9);background:transparent}.brand{font-weight:500;letter-spacing:.18em;color:#fff;margin-right:auto}.nav{display:flex;gap:0}.nav a{white-space:nowrap}.lang{white-space:nowrap}@media(min-width:761px){.nav a+a::before,.lang::before{content:"·";margin:0 16px;color:rgba(255,255,255,.58)}}
-.hero{position:relative;width:100%;max-width:none;min-height:clamp(520px,72vh,760px);display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:0;margin-bottom:clamp(72px,10vw,130px);padding:0;color:#fff;background:#697477}.hero-copy{position:relative;z-index:2;width:min(90%,900px);max-width:900px;margin:0 auto;padding:0;text-align:center;transform:translateY(-6vh)}.eyebrow{font:500 10px/1.35 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.86);margin-bottom:18px}.hero h1{font:400 35px/1.18 "Golos Text",sans-serif;letter-spacing:-.02em;margin:0 0 16px;max-width:none;white-space:nowrap}.hero-subtitle{font:400 17px/1.55 "Golos Text",sans-serif;letter-spacing:.015em;margin:0 auto;max-width:none;color:rgba(255,255,255,.82)}.hero-link,.text-link{display:inline-flex;gap:8px;align-items:center;padding-bottom:4px;border-bottom:1px solid currentColor;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.hero-link{font:500 13px/1.4 "Golos Text",sans-serif;letter-spacing:0;text-transform:none;color:#fff}.hero-image{position:absolute;inset:0;margin:0;overflow:hidden;z-index:0}.hero-image::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,23,26,.48) 0%,rgba(16,23,26,.25) 54%,rgba(16,23,26,.08) 100%)}.hero-image img{object-position:center 55%;filter:saturate(.62) brightness(.86)}
 .section{padding-bottom:clamp(90px,12vw,170px)}.about{display:grid;grid-template-columns:minmax(0,38%) minmax(0,52%);gap:10%;align-items:center}.about-image{width:100%;aspect-ratio:auto;overflow:visible;max-width:none;justify-self:start;margin:0}.about-image img{display:block;width:100%;height:auto;object-fit:contain;filter:grayscale(.92)}.label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:22px}.about .label{font:400 10px/1.35 var(--sans);letter-spacing:.14em;margin-bottom:18px}.about h2{font:400 clamp(30px,2.35vw,34px)/1.25 "Golos Text",sans-serif;letter-spacing:-.015em;margin:0 0 16px;max-width:560px}.rhythm h2{font:500 clamp(24px,2.5vw,34px)/1.25 var(--sans);letter-spacing:-.018em;margin:0 0 20px}.about p{max-width:560px;color:var(--soft);font:400 clamp(16px,1.25vw,18px)/1.65 "Golos Text",sans-serif;margin:0}.about.section{padding-bottom:96px}
 .step h3{font:400 17px/1.3 var(--sans);margin:0}.step p{margin:0;color:var(--soft);max-width:680px}
 .projects-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:26px;margin-bottom:36px}.projects h2{font:500 clamp(27px,3vw,40px)/1.2 var(--sans);letter-spacing:-.018em;margin:0}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.card{aspect-ratio:1.2;overflow:hidden}.card img{filter:saturate(.92);transition:transform .6s}.card:hover img{transform:scale(1.02)}.photo-story{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:48px;margin:clamp(70px,9vw,120px) auto}.photo-story__large{grid-column:6 / -1;grid-row:1 / span 2;aspect-ratio:6/5;overflow:hidden;margin:0}.photo-story__large img{object-position:30% 50%}.photo-story__small{grid-column:2 / span 3;grid-row:2;align-self:end;margin:0}.photo-story__small img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(.85) contrast(1.05);transition:filter 1.2s ease}.photo-story__small:hover img{filter:none}.photo-story__small figcaption{margin-top:16px;font-size:13px;color:var(--soft)}
@@ -32,7 +31,7 @@ header{position:absolute;top:0;left:0;width:100%;z-index:10;display:flex;align-i
  .island-copy{padding-block:clamp(44px,6vw,76px) 12px;max-width:980px}.island-copy .label{margin-bottom:14px}.island-copy p{max-width:690px;font:400 clamp(18px,2vw,26px)/1.5 var(--sans);color:var(--soft);margin:0}
 .cta{display:flex;align-items:center;justify-content:space-between;gap:30px;padding-block:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:clamp(70px,9vw,120px)}.cta h2{font:500 clamp(22px,2.2vw,30px)/1.3 var(--sans);letter-spacing:-.015em;margin:0;max-width:660px}.cta-link{font-size:12px;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap;border-bottom:1px solid currentColor;padding-bottom:5px}
 footer{background:linear-gradient(180deg,rgba(48,52,54,.42) 0%,rgba(48,52,54,.94) 78%),url('https://tianacyprus.com/assets/img/cyprus-coast.jpg') center 58%/cover;color:#f3f0e9;padding:34px 0 24px}.footer-top{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}.footer-name{font:300 22px/1.2 var(--serif)}.contacts{display:flex;gap:24px;flex-wrap:wrap;font-size:13px}.social{display:flex;gap:20px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.footer-bottom{border-top:1px solid #ffffff30;margin-top:30px;padding-top:16px;font-size:10px;letter-spacing:.13em;color:#c6c6c1;display:flex;justify-content:space-between}
-@media(max-width:760px){header{padding:16px var(--gutter);gap:12px;font-size:9px}.nav{gap:14px}.nav .nav-work,.nav .nav-contact{display:none}.hero{min-height:72svh;max-height:700px;display:flex;align-items:flex-start;justify-content:flex-start;margin-top:0;margin-bottom:76px}.hero-copy{position:absolute;top:43%;left:50%;width:calc(100% - 48px);max-width:380px;margin:0;padding:0;transform:translate(-50%,-50%);text-align:center}.hero h1{font-size:clamp(17px,5vw,20px);line-height:1.2;letter-spacing:0;max-width:none;margin:0 auto;white-space:nowrap}.hero-image img{object-position:60% 50%}.about{grid-template-columns:minmax(0,1fr);gap:22px}.about-image{width:min(78%,340px);max-width:340px;aspect-ratio:auto;justify-self:start;margin-left:0;margin-right:auto}.about-copy{padding-left:0}.about h2{font:400 clamp(16px,5.6vw,22px)/1.3 "Golos Text",sans-serif;letter-spacing:0;max-width:none;margin:0 0 14px;white-space:nowrap}.about .label{margin-bottom:16px}.about p{font:400 16px/1.6 "Golos Text",sans-serif;color:var(--soft);max-width:340px;margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{aspect-ratio:1.05}.photo-story{grid-template-columns:1fr;row-gap:28px;margin-block:64px}.photo-story__large{grid-column:1;grid-row:1;aspect-ratio:1/1;margin-inline:calc(-1 * var(--gutter))}.photo-story__small{grid-column:1;grid-row:2;width:62%}.rhythm{grid-template-columns:1fr;gap:22px;padding:24px}.rhythm-image{aspect-ratio:1.4;margin-inline:-24px}.rhythm h2{font-size:30px}.cta{display:block;padding-block:24px}.cta h2{font-size:25px;margin-bottom:20px}.footer-top{display:grid;grid-template-columns:1fr;gap:20px}.contacts{gap:14px 20px}.footer-bottom{font-size:9px}}
+@media(max-width:760px){header{padding:16px var(--gutter);gap:12px;font-size:9px}.nav{gap:14px}.nav .nav-work,.nav .nav-contact{display:none}.about{grid-template-columns:minmax(0,1fr);gap:22px}.about-image{width:min(78%,340px);max-width:340px;aspect-ratio:auto;justify-self:start;margin-left:0;margin-right:auto}.about-copy{padding-left:0}.about h2{font:400 clamp(16px,5.6vw,22px)/1.3 "Golos Text",sans-serif;letter-spacing:0;max-width:none;margin:0 0 14px;white-space:nowrap}.about .label{margin-bottom:16px}.about p{font:400 16px/1.6 "Golos Text",sans-serif;color:var(--soft);max-width:340px;margin:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{aspect-ratio:1.05}.photo-story{grid-template-columns:1fr;row-gap:28px;margin-block:64px}.photo-story__large{grid-column:1;grid-row:1;aspect-ratio:1/1;margin-inline:calc(-1 * var(--gutter))}.photo-story__small{grid-column:1;grid-row:2;width:62%}.rhythm{grid-template-columns:1fr;gap:22px;padding:24px}.rhythm-image{aspect-ratio:1.4;margin-inline:-24px}.rhythm h2{font-size:30px}.cta{display:block;padding-block:24px}.cta h2{font-size:25px;margin-bottom:20px}.footer-top{display:grid;grid-template-columns:1fr;gap:20px}.contacts{gap:14px 20px}.footer-bottom{font-size:9px}}
 
 
 /* ---------- lower homepage: editorial grid, island pause, photo footer ---------- */
@@ -193,137 +192,279 @@ footer {
 }
 
 </style>
-</head><body>
-<header class="wrap"><a class="brand" href="#">Tiana Cyprus</a><nav class="nav"><a class="nav-projects" href="#projects">Проекты</a></nav><span class="lang">RU / EN</span></header>
-<main>
-<section class="hero wrap"><div class="hero-copy"><h1>Недвижимость на&nbsp;Северном&nbsp;Кипре</h1></div><figure class="hero-image"><img src="https://tianacyprus.com/assets/img/hero.jpg" alt="Белая терраса у Средиземного моря"></figure></section>
-<section class="about section wrap" id="about">
-  <figure class="about-image">
-    <img src="https://tianacyprus.com/assets/img/tiana-full.jpg" alt="Тиана">
-  </figure>
-  <div class="about-copy">
-    <div class="label">ТИАНА</div>
-    <div class="about-note">
-      <p class="about-intro">Хорошая недвижимость начинается с понимания того, зачем она вам нужна.</p>
-      <p>На Северном Кипре проекты отличаются не только расположением и архитектурой. Важны сроки, условия покупки и то, насколько объект соответствует вашим планам.</p>
-      <p>Я начинаю с разговора, затем сравниваю подходящие проекты и помогаю отсеять лишнее.</p>
-      <p>Если вы решите приехать, я помогу организовать знакомство с островом и выбранными проектами.</p>
-      <p>Я сопровождаю вас на каждом этапе — от выбора недвижимости до оформления сделки и после покупки.</p>
-    </div>
-  </div>
-</section>
-
-<section class="projects section wrap projects-strip" id="projects">
-  <div class="projects-head">
-    <h2>Проекты</h2>
-    <a class="projects-all" href="/projects/"><span>Смотреть все</span><svg class="projects-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  </div>
-  <div class="projects-carousel" role="region" aria-label="Проекты" tabindex="0">
-    <figure class="project-slide"><img src="/preview/assets/projects/dolce-mare.jpg" alt="Dolce Mare" loading="lazy"><figcaption>Dolce Mare</figcaption></figure>
-    <figure class="project-slide"><img src="/preview/assets/projects/salamis.jpg" alt="Salamis" loading="lazy"><figcaption>Salamis</figcaption></figure>
-    <figure class="project-slide"><img src="/preview/assets/projects/esentepe-exclusive.jpg" alt="Esentepe Exclusive" loading="lazy"><figcaption>Esentepe Exclusive</figcaption></figure>
-    <figure class="project-slide"><img src="/preview/assets/projects/dolce-vita.jpg" alt="Dolce Vita" loading="lazy"><figcaption>Dolce Vita</figcaption></figure>
-    <figure class="project-slide"><img src="/preview/assets/projects/acol-marin.jpg" alt="Acol Marin" loading="lazy"><figcaption>Acol Marin</figcaption></figure>
-    <figure class="project-slide"><img src="/preview/assets/projects/seafront.jpg" alt="Seafront" loading="lazy"><figcaption>Seafront</figcaption></figure>
-  </div>
-</section>
-<section class="island-copy wrap" id="cyprus"><h2>РИТМ ОСТРОВА</h2><p>Жить здесь постоянно — не единственный сценарий. Для многих Северный Кипр становится вторым домом, куда возвращаются на несколько месяцев в году.</p></section>
-</main>
-<footer id="contact" class="footer-one-image">
-<div class="footer-desktop" aria-label="Контакты TIANA CYPRUS">
-  <div class="footer-main">
-    <figure class="footer-photo"><img src="/assets/img/footer-foot.jpg" alt="Морской пирс на побережье Северного Кипра"></figure>
-    <div class="footer-copy">
-      <div class="footer-info">
-        <div class="footer-contacts">
-          <a href="tel:+905356667715">+90 535 666 77 15</a>
-          <a href="mailto:tiana.selection@gmail.com">tiana.selection@gmail.com</a>
-        </div>
-        <nav class="social" aria-label="Социальные сети">
-          <a href="https://www.instagram.com/tianacyprus/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle class="icon-dot" cx="17.65" cy="6.55" r="1"/></svg></a>
-          <a href="https://wa.me/905356667715" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20.2 11.7a8.15 8.15 0 0 1-12.05 7.16L3.5 20l1.16-4.5A8.15 8.15 0 1 1 20.2 11.7Z"/><path d="M8.5 7.7c.25-.5.5-.5.8-.5h.55c.18 0 .38.08.5.4l.7 1.72c.1.24.1.4-.08.62l-.5.62c-.17.19-.14.38-.02.58.5.82 1.18 1.5 2.05 1.96.24.13.43.1.6-.1l.7-.82c.18-.2.38-.25.62-.15l1.65.78c.25.12.4.2.42.38.04.3-.12 1-.48 1.38-.36.4-1.02.67-1.66.66-.6 0-1.37-.2-2.34-.65-1.1-.5-2.18-1.36-3.05-2.43-.78-.96-1.25-2.02-1.35-2.8-.1-.78.15-1.3.4-1.65Z"/></svg></a>
-          <a href="https://t.me/+905356667715" aria-label="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="m3.2 11.45 16.55-6.7c.75-.3 1.4.2 1.15 1.23l-2.82 13.3c-.2.94-.77 1.17-1.57.73l-4.4-3.25-2.12 2.05c-.25.25-.45.45-.9.45l.32-4.48 8.18-7.38c.36-.32-.08-.5-.56-.19l-10.1 6.36-4.35-1.36c-.95-.3-.98-.96.62-1.6Z"/></svg></a>
-        </nav>
-      </div>
-      <div class="footer-brand">TIANA CYPRUS</div>
-      <div class="footer-legal">© 2026 TIANA CYPRUS</div>
-    </div>
-  </div>
-</div>
-<div class="footer-mobile">
-<div class="wrap footer-inner"><div class="footer-top"><div class="footer-name">TIANA CYPRUS</div><div class="contacts"><a class="contact-phone" href="tel:+905356667715">+90 535 666 77 15</a><a class="contact-email" href="mailto:tiana.selection@gmail.com">tiana.selection@gmail.com</a></div><nav class="social" aria-label="Социальные сети">
-<a href="https://wa.me/905356667715" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 11.7a8.15 8.15 0 0 1-12.05 7.16L3.5 20l1.16-4.5A8.15 8.15 0 1 1 20.2 11.7Z"/><path d="M8.5 7.7c.25-.5.5-.5.8-.5h.55c.18 0 .38.08.5.4l.7 1.72c.1.24.1.4-.08.62l-.5.62c-.17.19-.14.38-.02.58.5.82 1.18 1.5 2.05 1.96.24.13.43.1.6-.1l.7-.82c.18-.2.38-.25.62-.15l1.65.78c.25.12.4.2.42.38.04.3-.12 1-.48 1.38-.36.4-1.02.67-1.66.66-.6 0-1.37-.2-2.34-.65-1.1-.5-2.18-1.36-3.05-2.43-.78-.96-1.25-2.02-1.35-2.8-.1-.78.15-1.3.4-1.65Z"/></svg></a>
-<a href="https://t.me/+905356667715" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3.2 11.45 16.55-6.7c.75-.3 1.4.2 1.15 1.23l-2.82 13.3c-.2.94-.77 1.17-1.57.73l-4.4-3.25-2.12 2.05c-.25.25-.45.45-.9.45l.32-4.48 8.18-7.38c.36-.32-.08-.5-.56-.19l-10.1 6.36-4.35-1.36c-.95-.3-.98-.96.62-1.6Z"/></svg></a>
-<a href="https://www.instagram.com/tianacyprus/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle class="icon-dot" cx="17.65" cy="6.55" r="1"/></svg></a>
-</nav></div><div class="footer-bottom"><span>© Tiana Cyprus 2026</span></div></div>
-</div>
-</footer>
-
 <style>
-/* Preview-only project carousel */
-.projects-strip.projects.section{padding-top:clamp(44px,5.5vw,78px);padding-bottom:clamp(84px,10vw,144px)}
-.projects-strip .projects-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;border:0;padding:0;margin:0 0 26px}
-.projects-strip .projects-head h2{font:400 clamp(28px,2.5vw,36px)/1.2 "Golos Text",sans-serif;letter-spacing:-.02em;margin:0}
-.projects-all{flex:none;color:var(--soft);font:400 14px/1.4 "Golos Text",sans-serif;letter-spacing:0;white-space:nowrap}
-.projects-carousel{display:flex;gap:24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#c9cdca transparent;padding-bottom:8px}
-.projects-carousel::-webkit-scrollbar{height:4px}
-.projects-carousel::-webkit-scrollbar-track{background:transparent}
-.projects-carousel::-webkit-scrollbar-thumb{background:#c9cdca}
-.project-slide{flex:0 0 calc((100% - 48px)/3);min-width:0;margin:0;scroll-snap-align:start}
-.project-slide img{display:block;width:100%;height:auto;aspect-ratio:1.42;object-fit:cover}
-.project-slide figcaption{padding-top:12px;color:var(--ink);font:400 18px/1.35 "Golos Text",sans-serif;letter-spacing:-.01em}
-@media(max-width:760px){
- .projects-strip.projects.section{padding-top:40px;padding-bottom:76px}
- .projects-strip .projects-head{margin-bottom:20px}
- .projects-strip .projects-head h2{font-size:28px}
- .projects-all{font-size:13px}
- .projects-carousel{gap:16px;margin-right:calc(-1 * var(--gutter));padding-right:var(--gutter);scroll-padding-left:0}
- .project-slide{flex-basis:82%}
- .project-slide img{aspect-ratio:1.34}
- .project-slide figcaption{padding-top:10px;font-size:17px}
+/* Homepage introduction */
+body > header.wrap {
+  position: relative;
+  color: var(--ink);
+  background: var(--paper);
+}
+body > header .brand { color: var(--ink); }
+body > header .nav a + a::before,
+body > header .lang::before { color: var(--soft); }
+.hero.wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 80px) var(--gutter) clamp(64px, 8vw, 120px);
+  background: var(--paper);
+  color: var(--ink);
+}
+.hero-copy { min-width: 0; }
+.hero h1 {
+  margin: 0 0 22px;
+  font: 400 clamp(32px, 3.5vw, 56px)/1.13 "Golos Text", sans-serif;
+  letter-spacing: -.025em;
+}
+.hero-subtitle {
+  margin: 0;
+  color: var(--soft);
+  font: 400 clamp(16px, 1.4vw, 21px)/1.55 "Golos Text", sans-serif;
+}
+.hero-link {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--ink);
+  font: 400 15px/1.4 "Golos Text", sans-serif;
+}
+.hero-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hero-link:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.hero-illustration {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin: 0;
+  overflow: hidden;
+}
+.hero-illustration img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 80% center;
+  filter: none;
+}
+@media (max-width: 760px) {
+  .hero.wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding: 32px var(--gutter) 56px;
+  }
+  .hero h1 {
+    margin-bottom: 18px;
+    font-size: clamp(27px, 7.2vw, 40px);
+  }
+  .hero-illustration { aspect-ratio: 4 / 3; }
+  .hero-subtitle { font-size: 16px; }
+  .hero-link { margin-top: 22px; }
 }
 </style>
-<script>
-(() => {
-  const portrait = document.querySelector(".about-image");
-  const hasTouch = navigator.maxTouchPoints > 0 || "ontouchstart" in window;
-  if (!portrait || !hasTouch) return;
 
-  portrait.setAttribute("role", "button");
-  portrait.setAttribute("tabindex", "0");
-  portrait.setAttribute("aria-pressed", "false");
-  portrait.setAttribute("aria-label", "Показать фотографию в приглушённом цвете");
 
-  const toggleColor = () => {
-    const active = portrait.classList.toggle("is-color");
-    portrait.setAttribute("aria-pressed", String(active));
-    portrait.setAttribute(
-      "aria-label",
-      active ? "Вернуть чёрно-белую фотографию" : "Показать фотографию в приглушённом цвете"
-    );
-  };
+<style>
+/* Navigation */
+body > header.wrap { gap: 18px; }
+body > header .nav { display: flex; align-items: center; gap: 0; }
+body > header .nav > * {
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+  white-space: nowrap;
+}
+body > header .nav > * + *::before {
+  content: "·";
+  display: inline-block;
+  margin: 0 13px;
+  color: var(--soft);
+}
+body > header button { border: 0; padding: 0; background: none; cursor: pointer; }
+body > header .nav-unavailable { cursor: default; }
+body > header .lang::before { content: "·"; margin: 0 13px 0 0; color: var(--soft); }
+body > header .lang button { font: inherit; letter-spacing: inherit; color: var(--soft); }
+body > header .lang button[aria-pressed="true"] { color: var(--ink); }
+body > header .menu-toggle { display: none; }
+body > header a:focus-visible, body > header button:focus-visible,
+.cooperation a:focus-visible, .site-footer a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+/* About */
+.about .about-note, .about .about-note p {
+  text-align: left;
+  text-indent: 0;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+.about .about-note p + p { margin-top: 12px; }
+/* Cooperation */
+.cooperation.wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  gap: 8vw;
+  align-items: start;
+  padding-block: clamp(54px, 5vw, 72px) clamp(60px, 7vw, 96px);
+}
+.cooperation h2 {
+  margin: 0;
+  color: var(--soft);
+  font: 400 10px/1.35 var(--sans);
+  letter-spacing: .14em;
+}
+.cooperation-copy { max-width: 640px; }
+.cooperation-copy p {
+  margin: 0 0 12px;
+  color: var(--soft);
+  font: 400 16px/1.48 "Golos Text", sans-serif;
+}
+.cooperation-copy a {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--ink);
+  font: 400 15px/1.4 "Golos Text", sans-serif;
+}
+.cooperation-copy a:hover, .site-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+/* Footer */
+footer#contact.site-footer {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Golos Text", sans-serif;
+}
+.site-footer > .wrap { padding-block: 24px 28px; }
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px 28px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+footer#contact.site-footer .footer-name { color: var(--ink); font: 400 12px/1.4 "Golos Text", sans-serif; letter-spacing: .14em; }
+.site-footer .site-footer-contacts, .site-footer .footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  color: var(--soft);
+  font: 400 14px/1.5 "Golos Text", sans-serif;
+}
+.site-footer .footer-copyright {
+  margin-top: 18px;
+  color: var(--soft);
+  font: 400 11px/1.4 "Golos Text", sans-serif;
+}
+@media (max-width: 760px) {
+  body > header.wrap { gap: 14px; }
+  body > header .lang::before { content: none; }
+  body > header .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    width: 36px;
+    height: 32px;
+    align-items: center;
+  }
+  body > header .menu-toggle span { display: block; width: 19px; height: 1px; background: currentColor; }
+  body > header .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px var(--gutter) 22px;
+    background: var(--paper);
+  }
+  body > header .nav.is-open { display: flex; }
+  body > header .nav > * + *::before { content: none; }
+  .cooperation.wrap { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 38px 52px; }
+  .cooperation-copy p { font-size: 14.5px; line-height: 1.43; }
+  .site-footer .footer-content { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
+</style>
+<style>
+.cooperation-mobile-title { display: none; }
+@media (max-width: 760px) {
+  body > header.wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+  }
+  body > header .brand { order: 1; }
+  body > header .lang { order: 2; }
+  body > header .menu-toggle { display: none; }
+  body > header .nav {
+    order: 3;
+    position: static;
+    display: flex;
+    flex: 0 0 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 0;
+    padding: 0;
+    background: transparent;
+  }
+  body > header .nav > * {
+    font: 400 14px/1.45 "Golos Text", sans-serif;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  body > header .nav > * + *::before {
+    content: "·";
+    display: inline-block;
+    margin: 0 8px;
+    color: var(--soft);
+  }
+  .about.section { padding-bottom: 45px; }
+  main .projects-strip.projects.section { padding-top: 32px; padding-bottom: 61px; }
+  .cooperation.wrap { padding-block: 30px 42px; }
+  .cooperation-desktop-title { display: none; }
+  .cooperation-mobile-title { display: inline; }
+  .cooperation h2 {
+    font: 400 28px/1.2 "Golos Text", sans-serif;
+    letter-spacing: -.02em;
+    color: var(--ink);
+  }
+  footer#contact.site-footer > .wrap { padding-top: 19px; }
+}
+@media (max-width: 350px) {
+  body > header .nav > * { font-size: 13px; }
+  body > header .nav > * + *::before { margin: 0 6px; }
+}
+</style>
+<style>
+.cooperation.wrap h2 {
+  color: var(--ink);
+  font: 400 clamp(28px, 2.5vw, 36px)/1.2 "Golos Text", sans-serif;
+  letter-spacing: -.02em;
+}
+body > header button:disabled { cursor: default; }
+.site-footer-contacts { min-width: 0; }
+.site-footer-contacts a { white-space: nowrap; }
+@media (max-width: 760px) {
+  main .about.section { padding-bottom: 46px; }
+  main .projects-strip.projects.section { padding-bottom: 40px; }
+  .site-footer .site-footer-contacts { flex-wrap: wrap; }
+}
+@media (max-width: 350px) {
+  body > header .nav > * + *::before { margin: 0 4px; }
+}
+</style>
 
-  let keyboardActivated = false;
-  portrait.addEventListener("click", (event) => {
-    event.preventDefault();
-    if (event.detail === 0 && keyboardActivated) {
-      keyboardActivated = false;
-      return;
-    }
-    keyboardActivated = false;
-    toggleColor();
-  });
-
-  portrait.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      keyboardActivated = true;
-      toggleColor();
-    }
-  });
-})();
-</script>
-</body></html>
 
 <style>
 /* Editorial project publications — preview only */
@@ -444,11 +585,7 @@ footer {
 }
 
 /* Restore approved viewport scale and the prior section rhythm */
-.hero.wrap {
-  height: 100vh;
-  min-height: 100vh;
-  max-height: none;
-}
+
 .projects-strip.projects.section {
   padding-top: clamp(44px, 5.5vw, 78px);
   padding-bottom: clamp(84px, 10vw, 144px);
@@ -456,13 +593,7 @@ footer {
 .projects-strip .projects-head { margin-bottom: 26px; }
 .island-copy.wrap { padding-block-start: clamp(64px, 6vw, 88px); }
 @media (max-width: 760px) {
-  .hero.wrap {
-    height: 100vh;
-    height: 100dvh;
-    min-height: 100vh;
-    min-height: 100dvh;
-    max-height: none;
-  }
+  
   .projects-strip.projects.section {
     padding-top: 40px;
     padding-bottom: 76px;
@@ -473,18 +604,10 @@ footer {
 
 /* Final responsive navigation, viewport sizing, and footer edge */
 @media (min-width: 761px) {
-  .hero.wrap { height: 100vh; min-height: 100vh; max-height: none; }
+  
 }
 @media (max-width: 760px) {
-  .hero.wrap {
-    height: 100vh;
-    min-height: 100vh;
-    height: 100svh;
-    min-height: 100svh;
-    height: 100dvh;
-    min-height: 100dvh;
-    max-height: none;
-  }
+  
   .lang::before {
     content: "·";
     margin: 0 8px;
@@ -804,27 +927,11 @@ footer#contact .footer-bottom {
   }
 }
 
-/* Hero entrance and About portrait interaction */
-@keyframes hero-title-from-right {
-  from { opacity: 0; transform: translateX(28px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-.hero h1 { animation: hero-title-from-right .9s cubic-bezier(.22,.61,.36,1) both; }
-@media (max-width: 760px) {
-  @keyframes hero-title-from-right-mobile {
-    from { left: 14px; }
-    to { left: 0; }
-  }
-  .hero h1 {
-    position: relative;
-    animation: hero-title-from-right-mobile .65s cubic-bezier(.22,.61,.36,1) both;
-  }
-}
+/* About portrait interaction */
 .about-image img { filter: grayscale(.92); transition: filter 1.2s ease; }
 @media (hover: hover) and (pointer: fine) { .about-image:hover img { filter: grayscale(.25); } }
 .about-image.is-color img { filter: grayscale(.25); }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1 { animation: none; }
   .about-image img { transition: none; }
 }
 @media (max-width: 760px) {
@@ -938,3 +1045,149 @@ footer#contact .footer-bottom {
   }
 }
 </style>
+
+</head><body>
+<header class="wrap">
+  <a class="brand" href="#top">TIANA CYPRUS</a>
+  <nav class="nav" id="main-navigation" aria-label="Основная навигация">
+    <a href="#projects" data-i18n="projects">Проекты</a>
+    <button type="button" class="nav-unavailable" disabled aria-disabled="true" data-i18n="buyers">Покупателям</button>
+    <a href="#cooperation" data-i18n="cooperationNav">Сотрудничество</a>
+  </nav>
+  <div class="lang" aria-label="Язык">
+    <button type="button" data-language="ru" aria-pressed="true">RU</button><span aria-hidden="true"> / </span><button type="button" data-language="en" aria-pressed="false" disabled aria-disabled="true" title="Английская версия в подготовке">EN</button>
+  </div>
+  <button type="button" class="menu-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Открыть меню">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <h1 id="hero-title" data-i18n="heroTitle">Недвижимость<br>на Северном Кипре</h1>
+    <p class="hero-subtitle" data-i18n="heroSubtitle">Индивидуальный подбор и продажа.<br>Сопровождение покупки.<br>Профессиональное сотрудничество.</p>
+    <a class="hero-link" href="#projects" data-i18n="heroLink">Смотреть проекты →</a>
+  </div>
+  <figure class="hero-illustration"><img src="/assets/img/tiana-home-architecture.jpg" alt="Художественная иллюстрация современной приморской архитектуры с деревом и видом на море" width="1555" height="1012"></figure>
+</section>
+<section class="about section wrap" id="about">
+  <figure class="about-image">
+    <img src="https://tianacyprus.com/assets/img/tiana-full.jpg" alt="Тиана">
+  </figure>
+  <div class="about-copy">
+    <div class="label" data-i18n="aboutLabel">ТИАНА</div>
+    <div class="about-note">
+      <p data-i18n="about1">Я работаю с жилой и курортной недвижимостью на Северном Кипре.</p>
+      <p data-i18n="about2">В зависимости от ваших целей подбираю проекты, знакомлю с предложениями застройщиков и условиями покупки.</p>
+      <p data-i18n="about3">Организую ознакомительные поездки и просмотры недвижимости, сопровождаю клиентов в процессе покупки и остаюсь на связи после сделки.</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects section wrap projects-strip" id="projects">
+  <div class="projects-head">
+    <h2 data-i18n="projects">Проекты</h2>
+    <a class="projects-all" href="/projects/"><span data-i18n="allProjects">Смотреть все</span><svg class="projects-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+  <div class="projects-carousel" role="region" aria-label="Проекты" tabindex="0">
+    <figure class="project-slide"><img src="/preview/assets/projects/dolce-mare.jpg" alt="Dolce Mare" loading="lazy"><figcaption>Dolce Mare</figcaption></figure>
+    <figure class="project-slide"><img src="/preview/assets/projects/salamis.jpg" alt="Salamis" loading="lazy"><figcaption>Salamis</figcaption></figure>
+    <figure class="project-slide"><img src="/preview/assets/projects/esentepe-exclusive.jpg" alt="Esentepe Exclusive" loading="lazy"><figcaption>Esentepe Exclusive</figcaption></figure>
+    <figure class="project-slide"><img src="/preview/assets/projects/dolce-vita.jpg" alt="Dolce Vita" loading="lazy"><figcaption>Dolce Vita</figcaption></figure>
+    <figure class="project-slide"><img src="/preview/assets/projects/acol-marin.jpg" alt="Acol Marin" loading="lazy"><figcaption>Acol Marin</figcaption></figure>
+    <figure class="project-slide"><img src="/preview/assets/projects/seafront.jpg" alt="Seafront" loading="lazy"><figcaption>Seafront</figcaption></figure>
+  </div>
+</section>
+<section class="cooperation wrap" id="cooperation" aria-labelledby="cooperation-title">
+  <h2 id="cooperation-title">Сотрудничество</h2>
+  <div class="cooperation-copy">
+    <p data-i18n="cooperation1">Открыта к сотрудничеству с агентствами недвижимости, брокерами и другими профессиональными участниками рынка.</p>
+    <p data-i18n="cooperation2">Предоставляю информацию о проектах Северного Кипра, организую презентации и просмотры, сопровождаю клиентов партнёров.</p>
+    <a href="https://wa.me/905356667715" data-i18n="cooperationLink">Обсудить сотрудничество →</a>
+  </div>
+</section>
+</main>
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="footer-content">
+      <div class="footer-name">TIANA CYPRUS</div>
+      <div class="site-footer-contacts">
+        <a href="tel:+905356667715">+90 535 666 77 15</a>
+        <a href="mailto:tiana.selection@gmail.com">tiana.selection@gmail.com</a>
+      </div>
+      <nav class="footer-social" aria-label="Социальные сети">
+        <a href="https://www.instagram.com/tianacyprus/">Instagram</a>
+        <a href="https://wa.me/905356667715">WhatsApp</a>
+        <a href="https://t.me/+905356667715">Telegram</a>
+      </nav>
+    </div>
+    <div class="footer-copyright">© 2026 TIANA CYPRUS</div>
+  </div>
+</footer>
+
+<style>
+/* Preview-only project carousel */
+.projects-strip.projects.section{padding-top:clamp(44px,5.5vw,78px);padding-bottom:clamp(84px,10vw,144px)}
+.projects-strip .projects-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;border:0;padding:0;margin:0 0 26px}
+.projects-strip .projects-head h2{font:400 clamp(28px,2.5vw,36px)/1.2 "Golos Text",sans-serif;letter-spacing:-.02em;margin:0}
+.projects-all{flex:none;color:var(--soft);font:400 14px/1.4 "Golos Text",sans-serif;letter-spacing:0;white-space:nowrap}
+.projects-carousel{display:flex;gap:24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#c9cdca transparent;padding-bottom:8px}
+.projects-carousel::-webkit-scrollbar{height:4px}
+.projects-carousel::-webkit-scrollbar-track{background:transparent}
+.projects-carousel::-webkit-scrollbar-thumb{background:#c9cdca}
+.project-slide{flex:0 0 calc((100% - 48px)/3);min-width:0;margin:0;scroll-snap-align:start}
+.project-slide img{display:block;width:100%;height:auto;aspect-ratio:1.42;object-fit:cover}
+.project-slide figcaption{padding-top:12px;color:var(--ink);font:400 18px/1.35 "Golos Text",sans-serif;letter-spacing:-.01em}
+@media(max-width:760px){
+ .projects-strip.projects.section{padding-top:40px;padding-bottom:76px}
+ .projects-strip .projects-head{margin-bottom:20px}
+ .projects-strip .projects-head h2{font-size:28px}
+ .projects-all{font-size:13px}
+ .projects-carousel{gap:16px;margin-right:calc(-1 * var(--gutter));padding-right:var(--gutter);scroll-padding-left:0}
+ .project-slide{flex-basis:82%}
+ .project-slide img{aspect-ratio:1.34}
+ .project-slide figcaption{padding-top:10px;font-size:17px}
+}
+</style>
+<script>
+(() => {
+  const portrait = document.querySelector(".about-image");
+  const hasTouch = navigator.maxTouchPoints > 0 || "ontouchstart" in window;
+  if (!portrait || !hasTouch) return;
+
+  portrait.setAttribute("role", "button");
+  portrait.setAttribute("tabindex", "0");
+  portrait.setAttribute("aria-pressed", "false");
+  portrait.setAttribute("aria-label", "Показать фотографию в приглушённом цвете");
+
+  const toggleColor = () => {
+    const active = portrait.classList.toggle("is-color");
+    portrait.setAttribute("aria-pressed", String(active));
+    portrait.setAttribute(
+      "aria-label",
+      active ? "Вернуть чёрно-белую фотографию" : "Показать фотографию в приглушённом цвете"
+    );
+  };
+
+  let keyboardActivated = false;
+  portrait.addEventListener("click", (event) => {
+    event.preventDefault();
+    if (event.detail === 0 && keyboardActivated) {
+      keyboardActivated = false;
+      return;
+    }
+    keyboardActivated = false;
+    toggleColor();
+  });
+
+  portrait.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      keyboardActivated = true;
+      toggleColor();
+    }
+  });
+})();
+</script>
+
+</body></html>
